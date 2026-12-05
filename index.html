@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ayesha Ishaq - Portfolio</title>
   <style>
     * {
@@ -22,6 +23,7 @@
       padding: 1rem 2rem;
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 2rem;
       position: sticky;
       top: 0;
@@ -61,6 +63,7 @@
       color: white;
       text-align: center;
       padding: 4rem 1.5rem;
+      max-width: none;
     }
 
     #hero p {
@@ -135,6 +138,51 @@
       color: #666;
       font-size: 0.9rem;
       margin-top: 0.5rem;
+    }
+
+    .project-links {
+      margin-top: 0.8rem;
+    }
+
+    .project-links a {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      background-color: #1a1a2e;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    .project-links a:hover {
+      background-color: #4fd1c5;
+      color: #1a1a2e;
+    }
+
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .shots figure {
+      margin: 0;
+    }
+
+    .shots img {
+      width: 100%;
+      height: auto;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .shots figcaption {
+      font-size: 0.8rem;
+      color: #666;
+      margin-top: 0.3rem;
     }
 
     #contact a {
@@ -225,7 +273,7 @@
 
     <div class="skill">
       <p>MySQL — 90%</p>
-      <div class="bar"><div class="fill" style="width: 70%;"></div></div>
+      <div class="bar"><div class="fill" style="width: 90%;"></div></div>
     </div>
 
     <div class="skill">
@@ -239,6 +287,27 @@
     <h2>Projects</h2>
 
     <div class="project-card">
+      <h3>Velora Customer Support Chatbot <span class="status">Completed</span></h3>
+      <p>A rule-based customer support chatbot built with Python and a Streamlit chat interface. It recognizes delivery, refund, cancellation, and damaged-item complaints through keyword matching, collects the Order ID, and issues a ticket number for every registered complaint.</p>
+      <p class="tech">Python • Streamlit • Rule-based chatbot</p>
+
+      <div class="shots">
+        <figure>
+          <img src="images/velora-delivery.png" alt="Velora chat interface showing a late parcel complaint and a ticket number" loading="lazy">
+          <figcaption>Delivery complaint with ticket number</figcaption>
+        </figure>
+        <figure>
+          <img src="images/velora-damaged.png" alt="Velora chat interface showing a damaged product complaint and exit" loading="lazy">
+          <figcaption>Damaged product, ticket and exit</figcaption>
+        </figure>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/ayesha-ishaq26/velora-customer-support" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
       <h3>Full-Stack Food Ordering System <span class="status">Completed</span></h3>
       <p>Food ordering website built with PHP, MySQL, HTML, CSS and JavaScript. Features: menu, cart, cash on delivery and demo card payment, and orders saved in a database.</p>
       <p class="tech">HTML • CSS • JavaScript • PHP • MySQL</p>
@@ -246,7 +315,7 @@
 
     <div class="project-card">
       <h3>Online Food Ordering System</h3>
-      <p>A Database Systems project with schema design, 50 sample records, and SQL queries — built using MySQL, phpMyAdmin, and XAMPP.</p>
+      <p>A Database Systems project with schema design, 150 sample records, and SQL queries — built using MySQL, phpMyAdmin, and XAMPP.</p>
       <p class="tech">MySQL • phpMyAdmin • XAMPP</p>
     </div>
 
@@ -255,7 +324,7 @@
       <p>A Python application built using Abstract Base Classes, with composition and aggregation between order, customer, and delivery entities.</p>
       <p class="tech">Python • OOP</p>
     </div>
-    
+
     <div class="project-card">
       <h3>Calculator</h3>
       <p>A working calculator built with HTML, CSS and JavaScript. Supports addition, subtraction, multiplication, division, decimals, and handles division by zero.</p>
